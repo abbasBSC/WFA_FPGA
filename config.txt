@@ -1,0 +1,4 @@
+input path: ../input_sequences/dataset1000_100.seq
+sequence length: 1000
+error rate: 10
+axi burst: 16
